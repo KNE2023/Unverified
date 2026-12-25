@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.unverified.app.MiniGames4_6_14EngineTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-22T13:59:58" hostname="devbox" time="0.017">
+  <properties/>
+  <testcase name="cursorCrawl_round0_moveHoldRedWindow_andProgression" classname="com.unverified.app.MiniGames4_6_14EngineTest" time="0.005"/>
+  <testcase name="biometricRing_fiveLevelEscalation_doubleRing2FA_shieldAndFirewallMistakes" classname="com.unverified.app.MiniGames4_6_14EngineTest" time="0.006"/>
+  <testcase name="botFilter_decksSpacingVerifyMultiRingAndAlternatingSpeed" classname="com.unverified.app.MiniGames4_6_14EngineTest" time="0.005"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

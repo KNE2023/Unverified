@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.unverified.app.FirewallLanesEngineTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-22T13:59:58" hostname="devbox" time="0.041">
+  <properties/>
+  <testcase name="progression_advancesL1toL2toL3AndEntersEndlessSeamlesslyAt100" classname="com.unverified.app.FirewallLanesEngineTest" time="0.003"/>
+  <testcase name="collision_resetsPassProgressAndGuaranteesOneSecondRecoveryGap" classname="com.unverified.app.FirewallLanesEngineTest" time="0.007"/>
+  <testcase name="safeStart_holdsPausedUntilFirstTapAndClampsLanes" classname="com.unverified.app.FirewallLanesEngineTest" time="0.001"/>
+  <testcase name="sweeper_snapsOneLaneAt45PercentThreshold" classname="com.unverified.app.FirewallLanesEngineTest" time="0.0"/>
+  <testcase name="round0_fadesInOnePercentPerClickAndTransitionsAt100" classname="com.unverified.app.FirewallLanesEngineTest" time="0.0"/>
+  <testcase name="spawner_enforcesAntiCamping_safeGap_andExactLevelObstacleTypes" classname="com.unverified.app.FirewallLanesEngineTest" time="0.029"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

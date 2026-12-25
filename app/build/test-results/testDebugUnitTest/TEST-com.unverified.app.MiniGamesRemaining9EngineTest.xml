@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.unverified.app.MiniGamesRemaining9EngineTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-22T13:59:58" hostname="devbox" time="0.062">
+  <properties/>
+  <testcase name="finalAuditExactClickCountsAndAllSixGateTypes" classname="com.unverified.app.MiniGamesRemaining9EngineTest" time="0.006"/>
+  <testcase name="traceVerifyFiveLevelsPathValidityAndObstacles" classname="com.unverified.app.MiniGamesRemaining9EngineTest" time="0.013"/>
+  <testcase name="allFifteenMiniGamesScaleRound0TargetsFrom100To800By50" classname="com.unverified.app.MiniGamesRemaining9EngineTest" time="0.002"/>
+  <testcase name="factorSyncRound0AndLevel3MidTokenSwapGraceWindow" classname="com.unverified.app.MiniGamesRemaining9EngineTest" time="0.004"/>
+  <testcase name="sliderFitBarrierPairsAreAllSolvableAndPreviewHiddenOnLevel3" classname="com.unverified.app.MiniGamesRemaining9EngineTest" time="0.01"/>
+  <testcase name="uprightCheckSpawnOffsetsInversionAndLevel3Cardinals" classname="com.unverified.app.MiniGamesRemaining9EngineTest" time="0.004"/>
+  <testcase name="checkBurstClickBudgetsAndGoldPriorityRule" classname="com.unverified.app.MiniGamesRemaining9EngineTest" time="0.007"/>
+  <testcase name="passkeyEchoGlyphRulesBlindConfirmAndIsolatedPasskeyReset" classname="com.unverified.app.MiniGamesRemaining9EngineTest" time="0.003"/>
+  <testcase name="ddosGuardExactWaveCountsEncryptedDeflectAndSpoofHop" classname="com.unverified.app.MiniGamesRemaining9EngineTest" time="0.006"/>
+  <testcase name="tileAuditRowCountsNoTripleRepeatAndMistakeReset" classname="com.unverified.app.MiniGamesRemaining9EngineTest" time="0.005"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
